@@ -24,6 +24,6 @@ Since AsterixDB is a huge project, the most difficult challenge is to understand
 There are many features in AsterixDB are implemented with the same code skeleton. For example, when I implemented the new built-in function, namely _'union_mbr'_ , to compute the union MBR of the spatial property of a dataset, I first looked how the _'min'_ function was implemented in AsterixDB. I was surprised that _'min'_ function was built with around 12 new added classes and many modifications in other classes. Then I have to (and [I did](https://github.com/tinvukhac/asterixdb/commit/9fd4598eb05588e26446bf941f9241fd9119d335)) add the same things to implement _'union_mbr'_ function. This is a craftman work, which does not require much of innovation but need to be very careful to not break the system. Thus, it would be very helpful if there is a standard documentation, or even code snipet to help new developers to add their own features to AsterixDB. In this document, I will deliver some tutorials of how to add a new scalar function and aggregate function to AsterixDB.
 
 ## Github Commits and Repositories
-- Source code for stage 1: Please take a look at Section 2.1.
+- Source code for stage 1: Please take a look at [Section 2.1](https://github.com/tinvukhac/asterixdb/wiki/2.3.-PBSM-in-SQL).
 - Source code for stage 2: https://github.com/tinvukhac/asterixdb/tree/sj
 - Source code for stage 3: https://github.com/tinvukhac/asterixdb/tree/sj2
